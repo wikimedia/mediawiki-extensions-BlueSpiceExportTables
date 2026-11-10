@@ -5,7 +5,8 @@ mw.hook( 'oojsplus.grid.init' ).add( ( grid, cfg ) => {
 	}
 	const menu = new bs.exportTables.GridExportMenu( {
 		grid: grid,
-		dataProvider: cfg.provideExportData || false
+		dataProvider: cfg.provideExportData || false,
+		showCount: cfg.showExportCount || false
 	} );
 
 	const panel = new OO.ui.PanelLayout( { padded: true, expanded: false } );
@@ -22,6 +23,13 @@ mw.hook( 'oojsplus.grid.init' ).add( ( grid, cfg ) => {
 			align: 'backwards',
 			autoFlip: true,
 			verticalPosition: 'top'
+		}
+	} );
+	exportTool.getPopup().connect( menu, {
+		toggle: ( visible ) => {
+			if ( visible ) {
+				menu.updateCount();
+			}
 		}
 	} );
 
