@@ -59,7 +59,8 @@
 		"ext.bluespice.exportTables.main": {
 			"dependencies": [
 				"ext.bluespice",
-				"oojs-ui"
+				"oojs-ui",
+				"mediawiki.jqueryMsg"
 			],
 			"scripts": [
 				"dialog/ExportProgress.js",
@@ -70,6 +71,7 @@
 			],
 			"messages": [
 				"bs-exporttables-menu",
+				"bs-exporttables-menu-count",
 				"bs-exporttables-menu-csv",
 				"bs-exporttables-menu-xls",
 				"bs-exporttables-menu-xlsx",

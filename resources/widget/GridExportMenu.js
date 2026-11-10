@@ -4,9 +4,23 @@ window.bs.exportTables = window.bs.exportTables || {};
 bs.exportTables.GridExportMenu = function ( config ) {
 	this.grid = config.grid;
 	bs.exportTables.GridExportMenu.super.call( this, config );
+	if ( config.showCount ) {
+		this.countLabel = new OO.ui.LabelWidget();
+		this.countLabel.$element.css( { display: 'block', 'margin-bottom': '8px' } );
+		this.$element.prepend( this.countLabel.$element );
+	}
 };
 
 OO.inheritClass( bs.exportTables.GridExportMenu, bs.exportTables.ExportMenu );
+
+bs.exportTables.GridExportMenu.prototype.updateCount = function () {
+	if ( !this.countLabel ) {
+		return;
+	}
+	const store = this.grid.store;
+	this.countLabel.toggle( !store.totalApproximated );
+	this.countLabel.setLabel( mw.message( 'bs-exporttables-menu-count', store.getTotal() ).text() );
+};
 
 bs.exportTables.GridExportMenu.prototype.export = function ( mode ) {
 	this.grid.setLoading( true );

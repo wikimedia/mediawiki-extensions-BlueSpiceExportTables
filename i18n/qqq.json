@@ -9,6 +9,7 @@
 	},
 	"bs-exporttables-extension-description": "{{desc|name=BlueSpiceExportTables}}",
 	"bs-exporttables-menu": "Short label for a button that opens a menu wich shows possible exportable table formats.\n{{Identical|Export table}}",
+	"bs-exporttables-menu-count": "Sentence shown above the list of export formats (CSV, XLS, XLSX) of a grid.\n\nParameters:\n* $1 - number of rows that will be exported; also used for PLURAL",
 	"bs-exporttables-menu-csv": "Label for menu entry that exports a table to CSV. Should contain the file extension.\n{{Identical|Comma-separated values (CSV)}}",
 	"bs-exporttables-menu-xls": "{{optional}}\nLabel for menu entry that exports a table to xls. Should contain the file extension.\n{{Identical|Microsoft Office Excel 2003 (XLS)}}",
 	"bs-exporttables-menu-xlsx": "{{optional}}\nLabel for menu entry that exports a table to xlsx. Should contain the file extension.\n{{Identical|Microsoft Office Open XML (XLSX)}}",
