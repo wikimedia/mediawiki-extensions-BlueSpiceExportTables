@@ -6,6 +6,7 @@
 	},
 	"bs-exporttables-extension-description": "Permite a exportación de táboas a Excel e CSV",
 	"bs-exporttables-menu": "Exportar a táboa",
+	"bs-exporttables-menu-count": "Exportar {{PLURAL:$1|o resultado|os $1 resultados}} a",
 	"bs-exporttables-menu-csv": "Valores separados por comas (CSV)",
 	"bs-exporttables-ve-exportable-option": "Exportable",
 	"bs-exporttables-loading-text": "Agarda mentres se xeran os datos de exportación...",

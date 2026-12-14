@@ -7,6 +7,7 @@
 	},
 	"bs-exporttables-extension-description": "테이블의 엑셀 및 CSV 내보내기를 허용합니다",
 	"bs-exporttables-menu": "테이블 내보내기",
+	"bs-exporttables-menu-count": "$1개 {{PLURAL:$1|결과}}를 다음으로 내보내기",
 	"bs-exporttables-menu-csv": "CSV",
 	"bs-exporttables-ve-exportable-option": "내보내기 가능",
 	"bs-exporttables-loading-text": "내보내기 데이터가 생성되는 동안 기다려 주십시오...",
