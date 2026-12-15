@@ -10,5 +10,6 @@
 	"bs-exporttables-ve-exportable-option": "Izvozno",
 	"bs-exporttables-loading-text": "Počakajte, da se ustvarijo izvozni podatki ...",
 	"bs-exporttables-loading-title": "Izvoz tabele",
-	"bs-exporttables-statistics-btn-text": "Izvozi"
+	"bs-exporttables-statistics-btn-text": "Izvozi",
+	"bs-exporttables-menu-count": "Izvozi $1 {{PLURAL:$1|zadetek|zadetka|zadetke}} kot:"
 }
