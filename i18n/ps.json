@@ -6,6 +6,7 @@
 	},
 	"bs-exporttables-extension-description": "اېکسېل او سي‌اېس‌وي ته د لښتيالونو بهرلېږلو ته اجازه ورکوي",
 	"bs-exporttables-menu": "لښتيال بهرلېږل",
+	"bs-exporttables-menu-count": "$1 {{PLURAL:$1|پايلې|پايلو}} په توگه يې بهر ولېږئ",
 	"bs-exporttables-menu-csv": "کامې سره جلاشوي ارزښتونه (سي‌اېس‌وي)",
 	"bs-exporttables-ve-exportable-option": "بهرلېږلووړ",
 	"bs-exporttables-loading-text": "مهرباني وکړئ په تمه پاتې شئ؛ ترڅو د بهرلېږلو اومتوکي وزېږول شي...",
