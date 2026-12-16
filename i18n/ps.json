@@ -12,5 +12,6 @@
 	"bs-exporttables-loading-title": "لښتيال بهرلېږل",
 	"bs-exporttables-statistics-btn-text": "بهرلېږل",
 	"bs-exporttables-oojs-btn-aria-label": "بهرلېږل",
-	"bs-exporttables-export-error": "د لښتيال بهرلېږلو پرمهال تېروتنه رامنځته شوه. مهرباني وکړئ بيا هڅه وکړئ!"
+	"bs-exporttables-export-error": "د لښتيال بهرلېږلو پرمهال تېروتنه رامنځته شوه. مهرباني وکړئ بيا هڅه وکړئ!",
+	"bs-exporttables-menu-count": "$1 {{PLURAL:$1|پايلې|پايلو}} په توگه يې بهر ولېږئ"
 }
